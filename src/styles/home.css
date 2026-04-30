@@ -1,0 +1,235 @@
+.home-page {
+  background: var(--bg);
+}
+
+.home-hero {
+  position: relative;
+  min-height: calc(100vh - 72px);
+  overflow: hidden;
+  background: #ece8e2;
+}
+
+.home-hero-media {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 72px);
+  min-height: 760px;
+}
+
+.home-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.home-hero-media::before,
+.home-hero-media::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 27%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.home-hero-media::before {
+  left: 0;
+}
+
+.home-hero-media::after {
+  right: 0;
+}
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 20px 88px;
+}
+
+.home-hero-text {
+  width: 100%;
+  max-width: 980px;
+  text-align: center;
+}
+
+.home-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.34);
+  backdrop-filter: blur(8px);
+  color: #716b63;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.home-hero-text h2 {
+  margin-top: 22px;
+  font-family: "Noto Serif KR", serif;
+  font-size: clamp(52px, 5.4vw, 88px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+  color: #1f1d1a;
+}
+
+.home-hero-text p {
+  margin-top: 18px;
+  font-size: 18px;
+  font-weight: 400;
+  color: #5f5952;
+}
+
+.home-main-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 178px;
+  height: 54px;
+  margin-top: 28px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: var(--shadow-soft);
+  color: #2b2724;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.28s;
+}
+
+.home-main-btn:hover {
+  transform: translateY(-2px);
+  background: var(--point);
+  color: var(--text);
+}
+
+@media (max-width: 1024px) {
+  .home-hero-media {
+    min-height: 680px;
+  }
+
+  .home-hero-media::before,
+  .home-hero-media::after {
+    width: 20%;
+    backdrop-filter: blur(14px);
+  }
+
+  .home-hero-text h2 {
+    font-size: clamp(42px, 6vw, 64px);
+    line-height: 1.22;
+  }
+
+  .home-hero-text p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    min-height: calc(100vh - 68px);
+  }
+
+  .home-hero-media {
+    height: calc(100vh - 68px);
+    min-height: 620px;
+  }
+
+  .home-hero-media::before,
+  .home-hero-media::after {
+    width: 14%;
+    backdrop-filter: blur(10px);
+  }
+
+  .home-hero-overlay {
+    padding: 30px 18px 70px;
+  }
+
+  .home-label {
+    height: 34px;
+    padding: 0 15px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+  }
+
+  .home-hero-text h2 {
+    margin-top: 18px;
+    font-size: 40px;
+    line-height: 1.28;
+  }
+
+  .home-hero-text p {
+    margin-top: 14px;
+    font-size: 14px;
+  }
+
+  .home-main-btn {
+    min-width: 152px;
+    height: 48px;
+    margin-top: 22px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 430px) {
+  .home-hero {
+    min-height: calc(100vh - 68px);
+  }
+
+  .home-hero-media {
+    height: calc(100vh - 68px);
+    min-height: 560px;
+  }
+
+  .home-hero-media::before,
+  .home-hero-media::after {
+    width: 10%;
+    backdrop-filter: blur(7px);
+  }
+
+  .home-hero-overlay {
+    padding: 28px 14px 58px;
+  }
+
+  .home-label {
+    height: 30px;
+    padding: 0 12px;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .home-hero-text h2 {
+    margin-top: 16px;
+    font-size: 34px;
+    line-height: 1.32;
+  }
+
+  .home-hero-text p {
+    max-width: 280px;
+    margin: 12px auto 0;
+    font-size: 13px;
+    word-break: keep-all;
+  }
+
+  .home-main-btn {
+    min-width: 140px;
+    height: 44px;
+    margin-top: 20px;
+    padding: 0 22px;
+    font-size: 13px;
+  }
+}
