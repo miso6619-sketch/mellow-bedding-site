@@ -1,16 +1,73 @@
-# React + Vite
+# 🛏 Mellow Bedding
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+감성적인 침실 무드를 담아 제작한 침구 브랜드 콘셉트 웹사이트입니다.  
+React를 활용해 상품 리스트, 상세 페이지, 게시판, Q&A, 로그인 페이지를 구성한  
+개인 포트폴리오 프로젝트입니다.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 프로젝트 개요
+- 목적: 침구 브랜드 쇼핑몰 형태의 웹사이트 제작
+- 구성: Home / Shop / Detail / Board / Q&A / Login
+- 특징: 상품 확인, 게시글 필터, 문의 작성 기능을 담은 간결한 구조
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 주요 페이지
 
-## Expanding the ESLint configuration
+### 🏠 Home
+- 브랜드 분위기를 보여주는 메인 비주얼 구성
+- Shop 페이지로 이동하는 버튼 배치
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+### 🛍 Shop
+- 침구 상품 리스트 구성
+- 셔링 / 도트 / 프릴 / 스트라이프 카테고리 필터 기능 구현
+- 상품 클릭 시 상세 페이지로 이동
+
+---
+
+### 📄 Detail
+- 상품 이미지, 가격, 카테고리, 관리 정보 구성
+- React Router를 활용해 상품별 상세 페이지 연결
+
+---
+
+### 📝 Board
+- 침구 스타일링, 관리법, 소재 정보 콘텐츠 구성
+- 카테고리별 게시글 필터 기능 구현
+
+---
+
+### ❓ Q&A
+- localStorage를 활용한 문의 작성 및 삭제 기능
+- 자주 묻는 질문 아코디언 UI 구성
+
+---
+
+### 🔐 Login
+- 간단한 로그인 페이지 구성
+- localStorage를 활용한 로그인 상태 처리
+
+---
+
+## 🛠 사용 기술
+- React
+- React Router
+- JavaScript
+- CSS
+- Photoshop
+
+---
+
+## 🎨 디자인 포인트
+- 부드러운 베이지톤 중심의 컬러 사용
+- 침구 브랜드에 어울리는 포근한 무드 구성
+- 카드형 레이아웃과 둥근 버튼 디자인
+- Desktop / Tablet / Mobile 반응형 적용
+
+---
+
+## 🔗 프로젝트 링크
+👉 [사이트 바로가기](https://mellow-bedding-site.vercel.app/)
