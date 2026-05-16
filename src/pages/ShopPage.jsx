@@ -5,6 +5,7 @@ import "../styles/shop.css";
 
 const tabs = [
   { name: "전체", category: "all" },
+  { name: "기본", category: "color" },
   { name: "셔링", category: "shirring" },
   { name: "도트", category: "dot" },
   { name: "프릴", category: "frill" },
